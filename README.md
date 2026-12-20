@@ -11,7 +11,7 @@ Soy un desarrollador especializado en el **desarrollo multimodal**, combinando i
 - 💻 Desarrollando sistemas (como **DraiVen,** **AXIOM** y **Estoquia**).
 - 🕹️ Experimentando con hardware e IoT.
 - 🤝 Abierto a colaborar en proyectos de Machine Learning, Computer Vision y UI nativa.
-- 📫 Puedes encontrarme en X: [@gapcode](https://x.com/gapcode) o en mi web [protonlab.site](https://protonlab.site).
+- 📫 Puedes encontrarme en X: [@gapcode](https://x.com/gapcode) o en mi web [protonlab.site](https://genaropadron.com).
 
 ---
 
